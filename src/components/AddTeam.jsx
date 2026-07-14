@@ -31,7 +31,7 @@ const readValue = () => {
 
       console.log(response.data)
 
-      alert("Lab Added Successfully")
+      alert("Team Added Successfully")
 
     }
   ).catch(
@@ -158,7 +158,7 @@ return (
             <div className="col col-12 col-sm-12 col-md-6 col-lg-6 col-xl-6 col-xxl-6">
               <label className="form-label">Registration Date</label>
               <input
-                type="text"
+                type="Date"
                 className="form-control"
                 onChange={inputHandler}
                 name="registrationDate"
