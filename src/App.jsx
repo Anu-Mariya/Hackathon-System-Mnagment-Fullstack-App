@@ -4,6 +4,7 @@ import viteLogo from './assets/vite.svg'
 import heroImg from './assets/hero.png'
 import './App.css'
 import AddTeam from './components/AddTeam'
+import ViewAllTeams from './components/ViewAllTeams'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -11,6 +12,7 @@ function App() {
   return (
     <>
       <AddTeam />
+      <ViewAllTeams />
     </>
   )
 }
